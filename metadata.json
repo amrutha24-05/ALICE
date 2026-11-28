@@ -1,0 +1,6 @@
+{
+  "name": "ALICE",
+  "description": "ALICE — AI Language & Inclusive Communication Experience. Voice-first multilingual communication assistant for accessible communication and travel translation.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
